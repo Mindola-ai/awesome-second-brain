@@ -55,6 +55,7 @@ Assistants that answer questions and search over your own documents, notes, and 
 - [GPT4All](https://www.nomic.ai/gpt4all) - Desktop app to run local LLMs offline, with a LocalDocs feature to chat privately with your own files ([source](https://github.com/nomic-ai/gpt4all)) `oss` `local` `free` `ai`.
 - [Humata](https://www.humata.ai) - Web app to upload documents and ask questions across them, with answers cited back to your files `free` `ai`.
 - [Khoj](https://khoj.dev) - Self-hostable AI assistant that answers questions from your notes, documents, and the web using local or cloud models ([source](https://github.com/khoj-ai/khoj)) `oss` `selfhost` `local` `free` `ai` `mobile`.
+- [Knovum](https://github.com/madebyzan/knovum) - Desktop knowledge base that transcribes recordings and OCRs documents on the device, and cites the source behind each answer. `oss` `local` `free` `ai`.
 - [Mem](https://get.mem.ai) - AI note app that captures, auto-organizes, and resurfaces notes, and answers questions across them via chat `paid` `ai` `mobile`.
 - [Msty](https://msty.app) - Local-first desktop app to run online and offline models with a Knowledge Stack for chatting with your files `local` `free` `ai`.
 - [Notion AI](https://www.notion.com/product/ai) - AI built into Notion that answers questions and writes using content from your workspace and connected apps `paid` `ai` `mobile`.
