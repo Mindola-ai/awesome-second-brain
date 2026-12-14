@@ -119,6 +119,7 @@ Open-source and self-hostable knowledge bases, note apps, and wikis.
 
 Tools for saving articles, bookmarks, and highlights and resurfacing them later.
 
+- [1234asdf](https://1234asdf.com/) - Read-later app that pulls key points from saved articles and shows the source line each came from `free` `ai` `mobile`.
 - [Anybox](https://anybox.app/) - Native bookmark and read-later manager for Apple devices with iCloud sync and local storage `local` `paid` `mobile`.
 - [Fabric](https://fabric.so/) - AI workspace and file explorer that stores notes, files, and web clips and links them by meaning `free` `ai` `mobile`.
 - [Glasp](https://glasp.co/) - Social highlighter for web pages, PDFs, and YouTube that saves highlights and follows other people's highlights `free` `ai`.
