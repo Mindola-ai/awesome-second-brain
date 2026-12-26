@@ -120,6 +120,7 @@ Open-source and self-hostable knowledge bases, note apps, and wikis.
 Tools for saving articles, bookmarks, and highlights and resurfacing them later.
 
 - [Anybox](https://anybox.app/) - Native bookmark and read-later manager for Apple devices with iCloud sync and local storage `local` `paid` `mobile`.
+- [Browsevo](https://browsevo.com/) - Chrome extension that saves tabs and windows into workspaces with groups, tags, notes, and tasks for later `local` `free`.
 - [Fabric](https://fabric.so/) - AI workspace and file explorer that stores notes, files, and web clips and links them by meaning `free` `ai` `mobile`.
 - [Glasp](https://glasp.co/) - Social highlighter for web pages, PDFs, and YouTube that saves highlights and follows other people's highlights `free` `ai`.
 - [Hypothes.is](https://hypothes.is/) - Open-source web and PDF annotation layer for highlighting, note-taking, and shared or private discussion ([source](https://github.com/hypothesis/h)) `oss` `selfhost` `free`.
