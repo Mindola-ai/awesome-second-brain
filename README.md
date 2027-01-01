@@ -254,6 +254,7 @@ Plugins, publishing tools, and utilities that extend note-taking apps.
 - [Perlite](https://github.com/secure-77/Perlite) - Self-hosted web viewer that publishes an Obsidian vault with graph view and backlinks `oss` `selfhost` `free`.
 - [Quartz](https://quartz.jzhao.xyz/) - Static site generator that publishes Markdown notes and digital gardens with links and a graph view ([source](https://github.com/jackyzha0/quartz)) `oss` `selfhost` `free`.
 - [QuickAdd](https://github.com/chhoumann/quickadd) - Obsidian plugin for quick capture, templates, and macro-based note automation `oss` `local` `free`.
+- [See the Forest Atlas](https://community.obsidian.md/plugins/seetheforest-atlas) - Obsidian plugin turning a Markdown vault into an interactive star map and filename-free personal knowledge cards `local` `free`.
 - [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections) - Obsidian plugin that surfaces related notes and offers chat using local AI embeddings `oss` `local` `free` `ai`.
 - [Templater](https://github.com/SilentVoid13/Templater) - Obsidian templating plugin that inserts variables, dates, and JavaScript output into notes `oss` `local` `free`.
 - [TiddlyWiki](https://tiddlywiki.com/) - Self-contained non-linear notebook that stores an entire personal wiki in a single HTML file ([source](https://github.com/TiddlyWiki/TiddlyWiki5)) `oss` `selfhost` `local` `free`.
